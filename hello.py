@@ -1,1 +1,1 @@
-print("hello, Git!")
+print("Greetings from thread 2")
