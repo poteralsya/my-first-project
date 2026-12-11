@@ -3,3 +3,6 @@ print("Greetings from the first thread")
 print("hello, Git!")
 def greet(name):
     return f"Привет, {name}!"
+
+def goodbye(name):
+    return f"До свидания, {name}!"
