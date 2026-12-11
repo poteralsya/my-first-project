@@ -6,3 +6,7 @@ def greet(name):
 
 def goodbye(name):
     return f"До свидания, {name}!"
+
+def count_chars(text):
+    return len(text)
+
